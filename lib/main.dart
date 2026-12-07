@@ -10,7 +10,6 @@ import 'package:olay/pages/organize_login.dart';
 import 'package:olay/pages/registration.dart';
 import 'package:olay/pages/settings.dart';
 import 'package:olay/pages/ticket.dart';
-
 void main() {
   runApp(const EventApp());
 }
@@ -27,7 +26,7 @@ class EventApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
         useMaterial3: true,
       ),
-      initialRoute: '/login',
+      initialRoute: '/organize',
       routes: {
         '/login': (context) => const LoginPage(),
         '/home': (context) => const HomePage(),
@@ -37,7 +36,7 @@ class EventApp extends StatelessWidget {
         '/history': (context) => const HistoryPage(),
         '/settings': (context) => const SettingsPage(),
         '/organize-login': (context) => const OrgLoginPage(),
-        '/organize': (context) => const Organize(),
+        '/organize': (context) => Organize(),
         '/custom-form': (context) => const CustomForm(),
       },
     );
